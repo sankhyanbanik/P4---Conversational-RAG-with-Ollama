@@ -282,4 +282,4 @@ This project is a strong foundation for:
 
 ## 📄 License
 
-Add your preferred license information here if this project is intended for distribution.
+This project is licensed under the **MIT License**. See the `LICENSE` file for details.
